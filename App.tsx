@@ -2,19 +2,19 @@
 import React, { useState, createContext, useMemo, useCallback } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 
-import { Language } from './types';
-import { translations } from './data/content';
+import { Language } from './types.ts';
+import { translations } from './data/content.ts';
 
-import Header from './components/Header';
-import Footer from './components/Footer';
-import Home from './pages/Home';
-import Services from './pages/Services';
-import Pricing from './pages/Pricing';
-import Portfolio from './pages/Portfolio';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import OrderForm from './pages/OrderForm';
-import FAQ from './pages/FAQ';
+import Header from './components/Header.tsx';
+import Footer from './components/Footer.tsx';
+import Home from './pages/Home.tsx';
+import Services from './pages/Services.tsx';
+import Pricing from './pages/Pricing.tsx';
+import Portfolio from './pages/Portfolio.tsx';
+import About from './pages/About.tsx';
+import Contact from './pages/Contact.tsx';
+import OrderForm from './pages/OrderForm.tsx';
+import FAQ from './pages/FAQ.tsx';
 
 interface LanguageContextType {
   language: Language;
